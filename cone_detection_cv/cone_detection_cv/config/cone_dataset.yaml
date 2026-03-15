@@ -1,0 +1,12 @@
+# cone_dataset.yaml — YOLOv8 dataset configuration
+
+path: data/cone_dataset       # root directory
+train: images/train
+val:   images/val
+test:  images/test
+
+nc: 3                          # number of classes
+names:
+  0: blue_cone
+  1: yellow_cone
+  2: orange_cone
